@@ -2,7 +2,5 @@
 
 🧩 [Opdracht]()
 
-🔍 [Analyse]()
-
 📝 [Ontwerpen]()
 
